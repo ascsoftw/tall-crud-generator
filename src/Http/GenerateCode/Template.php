@@ -328,13 +328,13 @@ EOT;
 EOT;
     }
 
-//     public static function getChildItemTemplate()
-//     {
-//         return <<<'EOT'
+    //     public static function getChildItemTemplate()
+    //     {
+    //         return <<<'EOT'
 
-//     public $item;
+    //     public $item;
     // EOT;
-//     }
+    //     }
 
     public static function getRulesArray()
     {
